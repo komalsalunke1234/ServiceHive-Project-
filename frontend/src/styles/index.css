@@ -1,0 +1,44 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+	html {
+		scroll-behavior: smooth;
+	}
+
+	body {
+		min-height: 100%;
+		margin: 0;
+		font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+		background: #020617;
+		color: #f8fafc;
+	}
+
+	* {
+		box-sizing: border-box;
+	}
+
+	button,
+	input,
+	select,
+	textarea {
+		font: inherit;
+	}
+}
+
+#root {
+	min-height: 100vh;
+}
+
+@layer components {
+	.glass-panel {
+		@apply rounded-[2rem] border border-white/10 bg-white/5 shadow-xl backdrop-blur-xl;
+	}
+
+	.crm-card {
+		@apply rounded-[1.5rem] border border-white/10 bg-slate-950/60 p-5 shadow-lg shadow-slate-950/20;
+	}
+}
